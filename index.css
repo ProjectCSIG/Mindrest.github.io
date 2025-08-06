@@ -1,0 +1,17 @@
+.partone{
+    color: #CBF3F0
+}
+
+.parttwo{
+    color: #2EC4B6
+}
+
+.MainTitle{
+    display: flex;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    justify-content: center;
+    margin-top: 300px;
+
+}
